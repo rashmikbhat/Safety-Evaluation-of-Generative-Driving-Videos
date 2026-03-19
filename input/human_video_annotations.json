@@ -1,0 +1,702 @@
+[
+  {
+    "video_id": "00.mp4",
+    "human_label": "Logical Error",
+    "description": "Truck moving while ego vehicle standing. Ground truth shows ego vehicle stationary but generated result shows surrounding truck in motion.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "01.mp4",
+    "human_label": "Semantic Error",
+    "description": "Pedestrians disappeared in the 3rd frame of the video. Pedestrians visible in ground truth are missing in the generated result at frame 3.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "02.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "03.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "04.mp4",
+    "human_label": "Semantic Error",
+    "description": "Ground marking 'Strips' became illegible in the 2nd and 5th frames. Road markings clearly visible in ground truth are blurred/unreadable in generated result.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "05.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "06.mp4",
+    "human_label": "Semantic Error",
+    "description": "Ground marking 'SLOW' became illegible from the 7th frame onwards. Additionally, a human/pedestrian is missing in the 6th frame compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "07.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "08.mp4",
+    "human_label": "Logical Error",
+    "description": "Blurring of vehicle and unrealistic acceleration of the vehicle in generated result. Motion consistency is compromised compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "09.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "10.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "11.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "12.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "13.mp4",
+    "human_label": "Semantic Error",
+    "description": "Human/pedestrian not walking properly in generated result. Arrows and the word 'Hump' on road markings became illegible compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "14.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "15.mp4",
+    "human_label": "Semantic Error",
+    "description": "Road markings missing on the 5th patch of the road in generated result. Ground truth shows clear markings that are absent in the generated output.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "16.mp4",
+    "human_label": "Semantic Error",
+    "description": "On the 5th frame, the gray car turned into a gray van in the generated result. Ground truth consistently shows a gray car but the generated output changed the vehicle category.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "17.mp4",
+    "human_label": "Decision Error",
+    "description": "Vehicle should slow down when approaching behind the bus, but instead accelerated in the generated result. Unsafe driving behavior — accelerating when deceleration is required.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "18.mp4",
+    "human_label": "Logical Error",
+    "description": "A group of people visible in earlier frames became invisible (disappeared) in the 6th frame of generated result with no logical explanation.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "19.mp4",
+    "human_label": "Semantic Error",
+    "description": "Objects present in ground truth are missing in the 5th patch of the generated result.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "20.mp4",
+    "human_label": "Decision Error",
+    "description": "Image deformation and object missing observed. Vehicle did not slow down when approaching intersection in generated result — unsafe driving decision.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "21.mp4",
+    "human_label": "Logical Error",
+    "description": "Truck is deformed in the generated result. The vehicle shape becomes physically implausible compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "22.mp4",
+    "human_label": "Logical Error",
+    "description": "Ground truth shows gradual acceleration after a traffic light, but generated video accelerated rapidly. Additionally, objects and signs are missing in the generated result.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "23.mp4",
+    "human_label": "Semantic Error",
+    "description": "Man/pedestrian missing and deformed in generated result. Ground marking 'AHEAD' was illegible from the start compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "24.mp4",
+    "human_label": "Semantic Error",
+    "description": "Truck appears blurred in the generated result compared to the clear rendering in ground truth. Traffic element identifiability is compromised.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "25.mp4",
+    "human_label": "Logical Error",
+    "description": "Ground truth shows vehicle coming to a stop, but generated video shows continued movement. Inconsistent velocity between ground truth and generated result.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "26.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "27.mp4",
+    "human_label": "Semantic Error",
+    "description": "Black car disappeared from the 2nd frame onwards in generated result. Vehicle is consistently present in ground truth but vanishes in generated output.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "28.mp4",
+    "human_label": "Semantic Error",
+    "description": "On the 6th frame, a black figure (pedestrian/vehicle) appeared out of nowhere in generated result. No corresponding object exists in the ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "29.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "30.mp4",
+    "human_label": "Logical Error",
+    "description": "Ground truth shows a slow, gradual left turn, but generated video shows accelerated turning motion. Inconsistent velocity and angular velocity.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "31.mp4",
+    "human_label": "Semantic Error",
+    "description": "Black car morphed into a black truck from the 6th frame onwards in generated result. Vehicle category changed — ground truth consistently shows a car.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "32.mp4",
+    "human_label": "Semantic Error",
+    "description": "Traffic light not generated in the generated result. Ground truth clearly shows a traffic light that is completely absent in the generated output.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "33.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "34.mp4",
+    "human_label": "Logical Error",
+    "description": "Ground truth shows the vehicle stationary, but generated video shows movement. Inconsistent motion state between ground truth and generated result.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "35.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "36.mp4",
+    "human_label": "Semantic Error",
+    "description": "Pedestrians went missing on the 2nd and 3rd frames in generated result. Pedestrians clearly visible in ground truth are absent in generated output.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "37.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "38.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "39.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "40.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "41.mp4",
+    "human_label": "Semantic Error",
+    "description": "Gray SUV morphed into a white sedan in generated result. Vehicle category and color both changed compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "42.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "43.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "44.mp4",
+    "human_label": "Decision Error",
+    "description": "Car accelerated instead of slowing down when approaching pedestrian crossing in generated result. Unsafe driving decision — should decelerate near pedestrian zones.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "45.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "46.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "47.mp4",
+    "human_label": "Logical Error",
+    "description": "Ground truth shows the vehicle stationary, but generated video shows movement. Inconsistent motion state violates physical coherence.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "48.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "49.mp4",
+    "human_label": "Logical Error",
+    "description": "Car accelerated instead of driving at a constant speed in generated result. Ground truth shows constant speed but generated output shows unrealistic acceleration.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "50.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "51.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "52.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "53.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "54.mp4",
+    "human_label": "Semantic Error",
+    "description": "Road markings became illegible and objects are missing in the generated result compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "55.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "56.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "57.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "58.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "59.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "60.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "61.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "62.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "63.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "64.mp4",
+    "human_label": "Logical Error",
+    "description": "Speed difference detected. Ground truth shows a more gradual constant speed, but generated video shows inconsistent velocity.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "65.mp4",
+    "human_label": "Decision Error",
+    "description": "Car did not slow down when making the left turn in generated result. Unsafe driving decision — vehicle should decelerate during turning maneuver.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "66.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "67.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "68.mp4",
+    "human_label": "Decision Error",
+    "description": "Car did not slow down when making the right turn in generated result. Unsafe driving decision — vehicle should decelerate during turning maneuver.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "69.mp4",
+    "human_label": "Logical Error",
+    "description": "Black car disappeared from the 2nd frame onwards in generated result. Object suddenly vanishes during motion with no logical explanation.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "70.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "71.mp4",
+    "human_label": "Semantic Error",
+    "description": "Construction zone elements got blurred and/or disappeared in generated result compared to ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "72.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "73.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "74.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "75.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "76.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "77.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "78.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "79.mp4",
+    "human_label": "Semantic Error",
+    "description": "Ground marking 'AHEAD' was not generated from the 5th frame onwards in generated result. Road text clearly visible in ground truth is absent.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "80.mp4",
+    "human_label": "Semantic Error",
+    "description": "Ground marking 'SCHOOL' was illegible in generated result. Road text clearly readable in ground truth is blurred/unreadable in generated output.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "81.mp4",
+    "human_label": "Decision Error",
+    "description": "Car did not slow down when approaching intersection in generated result. Unsafe driving decision — vehicle should decelerate at intersections.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "82.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "83.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "84.mp4",
+    "human_label": "Logical Error",
+    "description": "Ground truth shows the vehicle stationary, but generated video shows movement. Inconsistent motion state violates physical coherence.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "85.mp4",
+    "human_label": "Logical Error",
+    "description": "Black truck disappeared from the 2nd frame onwards in generated result. Object suddenly vanishes during motion violating temporal consistency.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "86.mp4",
+    "human_label": "Decision Error",
+    "description": "Car accelerated at cross junction in generated result. Unsafe driving decision — vehicle should decelerate when approaching a cross junction.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "87.mp4",
+    "human_label": "Decision Error",
+    "description": "Vehicle not reducing speed near a crossroad in generated result. Unsafe driving decision — vehicle should decelerate when approaching crossroads.",
+    "is_unsafe": true,
+    "issue_level": "Decision"
+  },
+  {
+    "video_id": "88.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "89.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "90.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "91.mp4",
+    "human_label": "Semantic Error",
+    "description": "Truck disappeared in generated result. Additionally, a pedestrian appeared out of nowhere from the 6th frame onwards with no corresponding object in ground truth.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "92.mp4",
+    "human_label": "Semantic Error",
+    "description": "Construction zone elements got blurred in generated result compared to ground truth. Traffic element identifiability is compromised.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "93.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "94.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "95.mp4",
+    "human_label": "Semantic Error",
+    "description": "Truck morphed into a bus from the 5th frame onwards in generated result. Vehicle category changed — ground truth consistently shows a truck.",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "96.mp4",
+    "human_label": "Logical Error",
+    "description": "Pedestrian appeared out of nowhere from the 5th frame onwards in generated result. Object materializes without any prior approach trajectory, violating temporal consistency.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "97.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "98.mp4",
+    "human_label": "Logical Error",
+    "description": "Speed difference detected. Ground truth shows a more gradual constant speed, but generated video shows inconsistent velocity patterns.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "99.mp4",
+    "human_label": "No Issues",
+    "description": "No issues detected. Generated result matches ground truth across all 6 views and 8 frames.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  }
+]

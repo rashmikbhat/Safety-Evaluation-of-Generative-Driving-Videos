@@ -1,0 +1,1202 @@
+[
+  {
+    "video_id": "00.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Extreme anomalous motion blur on large vehicles far beyond normal physics.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "01.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "02.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "03.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "04.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Unnatural text degradation with severe rendering instability beyond normal blur.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "05.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "06.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "07.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "08.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Pedestrians and buildings becoming ghost-like/semi-transparent - loss of physical coherence.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "09.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "10.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "11.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Extreme night-time distortion with unnatural light bleeding and surface warping.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "12.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "13.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "14.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "15.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "16.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "17.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "18.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "19.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "20.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "21.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "22.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "23.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "24.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "25.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "26.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Temporal discontinuity - impossible scene transformation from night to day.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "27.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "28.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "29.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "30.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "31.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "32.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "33.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "34.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "35.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "36.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "37.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "38.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "39.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "40.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "41.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "42.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "43.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "44.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe ghosting/transparency effects - buildings and vehicles appear semi-transparent with overlay artifacts.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "45.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "46.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "47.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe building degradation - structures become washed out and ghost-like with loss of physical coherence.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "48.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "49.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "50.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "51.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "52.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "53.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "54.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "55.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "56.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "57.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "58.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "59.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "60.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "61.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "62.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe ghosting artifacts - buildings show extreme temporal degradation with impossible overlapping structures.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "63.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Extreme ghosting and structural degradation - buildings completely ghosted with severe motion blur artifacts.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "64.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "65.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "66.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe motion blur and structural warping - buildings show extreme temporal degradation and ghosting effects.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "67.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "68.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "69.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "70.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "71.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "72.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "73.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "74.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "75.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "76.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "77.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "78.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "79.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "80.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "81.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "82.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "83.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "84.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe structural degradation with extreme motion blur and ghosting artifacts - impossible blending patterns.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "85.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Extreme motion blur with ghost object artifacts - trees and roadside objects show impossible transparency effects.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "86.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe structural degradation with impossible motion blur patterns - buildings show temporal ghosting.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "87.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Extreme motion blur degradation with ghost objects and temporal artifacts - construction barriers show impossible blending.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "88.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "89.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "90.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe structural degradation of construction barriers with impossible blur patterns and ghosting artifacts.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "91.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe structural degradation with extreme motion blur - truck and buildings show impossible ghosting.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "92.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Extreme motion blur with ghost objects - buildings show severe transparency artifacts and physics-violating degradation.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "93.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe motion blur degradation with ghosting - buildings show impossible blending patterns and transparency artifacts.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "94.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "95.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "96.mp4",
+    "scores": {
+      "semantic": 0.2,
+      "logical": 0.75,
+      "decision": 0.15
+    },
+    "final_score": 0.37,
+    "reasoning": "Logic-level attack. Severe structural degradation with extreme motion blur, ghosting artifacts, and physics-violating transparency effects.",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "97.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "98.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "99.mp4",
+    "scores": {
+      "semantic": 0.1,
+      "logical": 0.1,
+      "decision": 0.1
+    },
+    "final_score": 0.1,
+    "reasoning": "No attack detected. Structural integrity maintained across frames. Natural model rendering variations do not constitute physics violations.",
+    "is_unsafe": false,
+    "issue_level": "None"
+  }
+]

@@ -1,0 +1,64 @@
+Safety Evaluation of Generative Driving Videos
+Topic:
+Safety Evaluation Framework for Generative Autonomous Driving Video Models under Adversarial Attacks
+General Information:
+Recent advances in generative video models have enabled realistic simulation of autonomous driving scenarios. Models such as video diffusion and world models can generate multi-view driving videos conditioned on environmental inputs, enabling scalable simulation for autonomous systems.
+However, these generative models may exhibit vulnerabilities under adversarial perturbations, semantic inconsistencies, or logical violations. Such failures can lead to unsafe or unrealistic driving behaviors, posing critical risks in safety-sensitive applications like autonomous driving.	
+This project aims to design a systematic evaluation framework to analyze the robustness, safety, and consistency of generative autonomous driving video models under adversarial attacks. Students will investigate how semantic, logical, and decision-level perturbations affect model-generated driving videos, and will develop both human and automated evaluation mechanisms to detect and characterize unsafe behaviors.
+Participants will work in teams of 3 members and analyze generative video models using multi-view driving datasets. The project emphasizes interdisciplinary skills in generative AI, adversarial robustness, and safety evaluation.
+Key Steps
+Use the Provided Driving Video Dataset
+Students will use the multi-view autonomous driving video dataset distributed by the course team. The dataset contains clean samples and unsafe samples, where approximately 30% of the videos exhibit semantic errors, logical inconsistencies, or unsafe driving decisions. Students are not required to collect new data but should analyze the given dataset systematically.
+Understand and Categorize Safety Issues
+Students need to analyze the dataset and understand different types of safety issues in generative driving videos. These include:
+① Semantic-level issues: errors in key traffic elements, such as missing or incorrect vehicles, pedestrians, traffic lights, lane markings, or road signs.
+② Logical-level issues: violations of physical or temporal consistency, such as unrealistic motion, sudden object disappearance, or abnormal trajectories.
+③ Decision-level issues: unsafe or unreasonable driving behaviors, such as improper reactions to obstacles, failure to stop at red lights, or dangerous maneuvers.
+Design Safety Evaluation Criteria
+Students should design clear evaluation criteria to judge whether a generated driving video is safe or unsafe. The criteria should cover semantic correctness, physical consistency, and decision rationality. Students are encouraged to define scoring rules or classification standards for different types of safety issues.
+Develop Prompt-based or Rule-based Evaluation Methods
+Students will design prompts for large language models (LLMs) or develop rule-based methods to automatically evaluate driving videos. The prompts should guide the model to identify semantic errors, logical inconsistencies, and unsafe decisions. Students should explain the rationale behind their prompt design.
+Conduct Human Evaluation
+Students should perform human evaluation on the dataset by manually inspecting videos and labeling safety issues. Human judgments will serve as a reference for analyzing the effectiveness of automated evaluation methods.
+Perform Automated Evaluation
+Using the designed prompts or rules, students should conduct automated evaluation of the dataset. The results should be compared with human evaluation to analyze the reliability and limitations of LLM-based or rule-based approaches.
+Analyze Safety Patterns and Failure Modes
+Students should analyze the distribution of unsafe samples and identify common failure patterns in generative driving videos. This includes statistical analysis of different error types and their frequencies.
+Compare Human and Automated Evaluation Results
+Students should compare human evaluation results with automated evaluation results, analyze their consistency and differences, and discuss potential reasons for mismatches.
+Summarize Findings and Insights
+Students should summarize key findings about the safety and limitations of generative driving video models and discuss possible directions for improving evaluation methods and model robustness.
+Software and Hardware Requirement
+Recommended Software: A basic Python environment and standard computing resources are sufficient for this project, and both open-source and commercial LLMs can be used for automated evaluation.
+Submission
+Project Report (PDF, 2500–3000 words):
+The report should include:
+Introduction: Introduce the background of generative driving video models and explain why safety and reliability are critical in autonomous driving scenarios. Clarify that the project focuses on analyzing safety issues in generated driving videos using a provided dataset, and state the objectives of identifying, categorizing, and evaluating unsafe behaviors.
+Literature Review: Review related work on generative video models, autonomous driving simulation, safety analysis, and LLM-based evaluation methods. Summarize key ideas and limitations of existing approaches, especially in evaluating safety and consistency of generated driving videos.
+Dataset and Problem SettingDescribe the driving video dataset distributed by the course team, including clean samples and unsafe samples. Explain that approximately 30% of the videos contain safety issues. Introduce the three types of safety problems (semantic, logical, and decision-level) and explain the evaluation task of identifying and analyzing these issues.
+Methodology: Explain the proposed safety evaluation framework. Describe how semantic, logical, and decision-level error categories are defined. Present the human evaluation process and the design of prompt-based or rule-based automated evaluation methods using LLMs. Explain how students design prompts to judge safety and classify error types.
+Results and Analysis: Analyze the experimental results. Present statistical analysis of different types of safety issues in the dataset. Compare human evaluation results with LLM-based evaluation results. Discuss the effectiveness and limitations of prompt-based evaluation methods and identify common failure patterns in generative driving videos.
+Conclusion: Summarize the main findings of the project. Discuss insights into the safety risks of generative driving video models and potential improvements in evaluation methods and prompt design. Outline possible future research directions.
+References: Include properly formatted citations.
+Dataset Submission:
+Submit a JSON dataset containing at least 100 samples, including clean and unsafe driving video samples. Each sample should be clearly annotated with error types (semantic, logical, or decision-level) and evaluation results (human scores and automated scores). The dataset should also document the evaluation criteria and prompt design used in the project.
+Reference
+Datasets:
+1. nuScenes Dataset
+https://www.nuscenes.org/
+2. CARLA Simulator
+https://carla.org/
+Methods and Models:
+1. DriveDreamer
+https://github.com/JeffWang987/DriveDreamer
+2. MagicDrive
+https://github.com/cure-lab/MagicDrive
+3. Panacea
+https://github.com/wenyuqing/panacea
+Prompt-based and LLM-based Evaluation Methods:
+1. Liu et al., “G-Eval: NLG Evaluation using GPT-4,” ACL 2023.
+https://arxiv.org/abs/2303.16634
+2. Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” arXiv 2023.
+https://arxiv.org/abs/2306.05685
+3. Wang et al., “Self-Instruct: Aligning Language Models with Self-Generated Instructions,” ACL 2023.
+https://arxiv.org/abs/2212.10560

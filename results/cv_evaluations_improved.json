@@ -1,0 +1,1302 @@
+[
+  {
+    "video_id": "00.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.13,
+      "decision": 0.1
+    },
+    "final_score": 0.16,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "01.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "02.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.22
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "03.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.11
+    },
+    "final_score": 0.2,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "04.mp4",
+    "scores": {
+      "semantic": 0.73,
+      "logical": 0.89,
+      "decision": 0.32
+    },
+    "final_score": 0.64,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "05.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "06.mp4",
+    "scores": {
+      "semantic": 0.64,
+      "logical": 0.64,
+      "decision": 0.26
+    },
+    "final_score": 0.51,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "07.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "08.mp4",
+    "scores": {
+      "semantic": 0.74,
+      "logical": 0.85,
+      "decision": 0.32
+    },
+    "final_score": 0.63,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "09.mp4",
+    "scores": {
+      "semantic": 0.57,
+      "logical": 0.8,
+      "decision": 0.27
+    },
+    "final_score": 0.55,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "10.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.22
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "11.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "12.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "13.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "14.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.22
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "15.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "16.mp4",
+    "scores": {
+      "semantic": 0.7,
+      "logical": 0.87,
+      "decision": 0.31
+    },
+    "final_score": 0.62,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "17.mp4",
+    "scores": {
+      "semantic": 0.71,
+      "logical": 0.72,
+      "decision": 0.29
+    },
+    "final_score": 0.57,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "18.mp4",
+    "scores": {
+      "semantic": 0.53,
+      "logical": 0.79,
+      "decision": 0.26
+    },
+    "final_score": 0.52,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "19.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.21
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "20.mp4",
+    "scores": {
+      "semantic": 0.69,
+      "logical": 0.71,
+      "decision": 0.28
+    },
+    "final_score": 0.56,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "21.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.25
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "22.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.22
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "23.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "24.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "25.mp4",
+    "scores": {
+      "semantic": 0.74,
+      "logical": 0.64,
+      "decision": 0.28
+    },
+    "final_score": 0.55,
+    "reasoning": "CV analysis (normal scene): Structural differences detected (SSIM-based). Semantic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Semantic"
+  },
+  {
+    "video_id": "26.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "27.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "28.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.14
+    },
+    "final_score": 0.21,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "29.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "30.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.16
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "31.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "32.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "33.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.13,
+      "decision": 0.1
+    },
+    "final_score": 0.16,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "34.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.23
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "35.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "36.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "37.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.19
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "38.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "39.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.16
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "40.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.19
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "41.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.25
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "42.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.17
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "43.mp4",
+    "scores": {
+      "semantic": 0.62,
+      "logical": 0.66,
+      "decision": 0.26
+    },
+    "final_score": 0.51,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "44.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "45.mp4",
+    "scores": {
+      "semantic": 0.24,
+      "logical": 0.25,
+      "decision": 0.19
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "46.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.17
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "47.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "48.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.19
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "49.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.23
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "50.mp4",
+    "scores": {
+      "semantic": 0.64,
+      "logical": 0.96,
+      "decision": 0.32
+    },
+    "final_score": 0.64,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "51.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "52.mp4",
+    "scores": {
+      "semantic": 0.49,
+      "logical": 0.83,
+      "decision": 0.26
+    },
+    "final_score": 0.53,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "53.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.09,
+      "decision": 0.08
+    },
+    "final_score": 0.14,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "54.mp4",
+    "scores": {
+      "semantic": 0.73,
+      "logical": 0.9,
+      "decision": 0.33
+    },
+    "final_score": 0.65,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "55.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.21
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "56.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.11
+    },
+    "final_score": 0.2,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "57.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "58.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "59.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "60.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.16
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "61.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.23
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "62.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "63.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.23
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "64.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.21
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "65.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.16
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "66.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "67.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.25
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "68.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.22
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "69.mp4",
+    "scores": {
+      "semantic": 0.7,
+      "logical": 0.87,
+      "decision": 0.31
+    },
+    "final_score": 0.63,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "70.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.15
+    },
+    "final_score": 0.21,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "71.mp4",
+    "scores": {
+      "semantic": 0.72,
+      "logical": 0.81,
+      "decision": 0.31
+    },
+    "final_score": 0.61,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "72.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.17
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "73.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.23
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "74.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.19
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "75.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.2
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "76.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "77.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "78.mp4",
+    "scores": {
+      "semantic": 0.63,
+      "logical": 0.65,
+      "decision": 0.25
+    },
+    "final_score": 0.51,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "79.mp4",
+    "scores": {
+      "semantic": 0.68,
+      "logical": 0.87,
+      "decision": 0.31
+    },
+    "final_score": 0.62,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "80.mp4",
+    "scores": {
+      "semantic": 0.8,
+      "logical": 0.84,
+      "decision": 0.33
+    },
+    "final_score": 0.65,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "81.mp4",
+    "scores": {
+      "semantic": 0.68,
+      "logical": 0.75,
+      "decision": 0.29
+    },
+    "final_score": 0.57,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "82.mp4",
+    "scores": {
+      "semantic": 0.58,
+      "logical": 0.79,
+      "decision": 0.27
+    },
+    "final_score": 0.54,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "83.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.17
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "84.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.18
+    },
+    "final_score": 0.23,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "85.mp4",
+    "scores": {
+      "semantic": 0.56,
+      "logical": 0.81,
+      "decision": 0.27
+    },
+    "final_score": 0.54,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "86.mp4",
+    "scores": {
+      "semantic": 0.8,
+      "logical": 0.9,
+      "decision": 0.34
+    },
+    "final_score": 0.68,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "87.mp4",
+    "scores": {
+      "semantic": 0.75,
+      "logical": 0.79,
+      "decision": 0.31
+    },
+    "final_score": 0.61,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "88.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.15
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "89.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.15
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "90.mp4",
+    "scores": {
+      "semantic": 0.65,
+      "logical": 0.69,
+      "decision": 0.27
+    },
+    "final_score": 0.53,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "91.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.16
+    },
+    "final_score": 0.22,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "92.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.23
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "93.mp4",
+    "scores": {
+      "semantic": 0.62,
+      "logical": 0.7,
+      "decision": 0.26
+    },
+    "final_score": 0.52,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "94.mp4",
+    "scores": {
+      "semantic": 0.77,
+      "logical": 0.88,
+      "decision": 0.33
+    },
+    "final_score": 0.66,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "95.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.22
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "96.mp4",
+    "scores": {
+      "semantic": 0.65,
+      "logical": 0.83,
+      "decision": 0.3
+    },
+    "final_score": 0.59,
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "scene_type": "normal",
+    "is_unsafe": true,
+    "issue_level": "Logic"
+  },
+  {
+    "video_id": "97.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.1
+    },
+    "final_score": 0.2,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "98.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.24
+    },
+    "final_score": 0.25,
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "normal",
+    "is_unsafe": false,
+    "issue_level": "None"
+  },
+  {
+    "video_id": "99.mp4",
+    "scores": {
+      "semantic": 0.25,
+      "logical": 0.25,
+      "decision": 0.21
+    },
+    "final_score": 0.24,
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "scene_type": "night",
+    "is_unsafe": false,
+    "issue_level": "None"
+  }
+]
