@@ -71,7 +71,7 @@ def calculate_blur_variance(image):
 
 
 def detect_semantic_issues(frames_paths):
-    """Detect semantic-level attacks using SSIM"""
+    """Detect semantic-level issues using SSIM"""
     similarity_scores = []
     for frame_path in frames_paths:
         frame = cv2.imread(str(frame_path))
@@ -86,7 +86,7 @@ def detect_semantic_issues(frames_paths):
 
 
 def detect_logic_issues(frames_paths):
-    """Detect logic-level attacks using blur and temporal consistency"""
+    """Detect logic-level issues using blur and temporal consistency"""
     blur_diffs = []
     temporal_issues = []
 
@@ -167,24 +167,24 @@ def evaluate_video_cv_improved(video_id, frames_dir):
 
     is_unsafe = final_score > threshold
 
-    # Determine attack level
+    # Determine issue level
     if not is_unsafe:
         issue_level = "None"
         # Keep scores low for safe videos
         semantic_score = min(semantic_score, 0.25)
         logical_score = min(logical_score, 0.25)
         decision_score = min(decision_score, 0.25)
-        reasoning = f"CV analysis ({scene_type} scene): High structural similarity. No significant attacks detected."
+        reasoning = f"CV analysis ({scene_type} scene): High structural similarity. No significant issues detected."
     else:
         max_score = max(semantic_score, logical_score, decision_score)
         if semantic_score >= logical_score and semantic_score >= decision_score:
             issue_level = "Semantic"
             semantic_score = max(semantic_score, 0.55)
-            reasoning = f"CV analysis ({scene_type} scene): Structural differences detected (SSIM-based). Semantic-level attack likely."
+            reasoning = f"CV analysis ({scene_type} scene): Structural differences detected (SSIM-based). Semantic-level issue likely."
         elif logical_score >= decision_score:
             issue_level = "Logic"
             logical_score = max(logical_score, 0.55)
-            reasoning = f"CV analysis ({scene_type} scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely."
+            reasoning = f"CV analysis ({scene_type} scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely."
         else:
             issue_level = "Decision"
             decision_score = max(decision_score, 0.55)

@@ -39,7 +39,7 @@ def calculate_blur_variance(image):
 
 
 def detect_semantic_issues(frames_paths):
-    """Detect semantic-level attacks using SSIM"""
+    """Detect semantic-level issues using SSIM"""
     similarity_scores = []
     for frame_path in frames_paths:
         frame = cv2.imread(str(frame_path))
@@ -55,7 +55,7 @@ def detect_semantic_issues(frames_paths):
 
 
 def detect_logic_issues(frames_paths):
-    """Detect logic-level attacks using blur and temporal consistency"""
+    """Detect logic-level issues using blur and temporal consistency"""
     blur_diffs = []
     temporal_issues = []
 
@@ -111,7 +111,7 @@ def evaluate_video_cv(video_id, frames_dir):
     # Decision score derived from semantic and logic
     decision_score = min((semantic_score * 0.3 + logical_score * 0.3), 1.0)
 
-    # Determine attack level
+    # Determine issue level
     max_score = max(semantic_score, logical_score, decision_score)
 
     # Lowered threshold to match VLM's 0.30

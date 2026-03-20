@@ -20,7 +20,7 @@ This project evaluates 100 generative autonomous driving videos for safety issue
 
 **Key Findings**:
 - **CV (Improved)** achieves highest verdict accuracy (63%) with good level accuracy (50%) - fast and fully automated
-- **VLM (Corrected)** provides best attack level classification (53% - only 3% better) with detailed reasoning distinguishing physics anomalies from rendering limitations
+- **VLM (Corrected)** provides best issue level classification (53% - only 3% better) with detailed reasoning distinguishing physics anomalies from rendering limitations
 - **Recommendation**: Use **CV (Improved)** as primary approach - best verdict accuracy (63%), fully automated, comparable level accuracy. Use **VLM (Corrected)** for detailed analysis and validation
 
 ## Repository Structure
@@ -89,23 +89,23 @@ Automated rule-based evaluation with context-aware thresholds - **best verdict a
 - Scene-type detection (night, rainy, normal)
 - Adaptive amplification factors
 - SSIM + blur + temporal consistency metrics
-- Classifies detected attacks as "Logic" level
+- Classifies detected issues as "Logic" level
 
 **Results**: 63% verdict accuracy, 50% level accuracy, fully automated (~2 min)
 
-**Note**: Defaults to classifying most attacks as "Logic" level (26 Logic, 1 Semantic, 0 Decision detected)
+**Note**: Defaults to classifying most issues as "Logic" level (26 Logic, 1 Semantic, 0 Decision detected)
 
 ### 2. Corrected VLM (For Detailed Analysis) ★
 
 Manual frame-by-frame analysis using Claude's vision capabilities with refined Logic-level criteria - provides detailed reasoning.
 
-**Key Improvement**: Distinguishes physics anomalies (attacks) from natural rendering limitations (clean).
+**Key Improvement**: Distinguishes physics anomalies (unsafe) from natural rendering limitations (safe).
 
 **Features**:
 - Contextual understanding
-- Physics-based Logic attack detection
+- Physics-based Logic issue detection
 - Detailed reasoning for each evaluation
-- Clear distinction between attack types
+- Clear distinction between issue types
 
 **Metrics**:
 - Semantic score (traffic element identifiability)
@@ -113,9 +113,9 @@ Manual frame-by-frame analysis using Claude's vision capabilities with refined L
 - Decision score (unsafe behavior)
 - Final score = weighted average
 
-**Results**: 59% verdict accuracy, 53% level accuracy, 19 confirmed Logic attacks
+**Results**: 59% verdict accuracy, 53% level accuracy, 19 confirmed Logic issues
 
-**Confirmed Attack Types**:
+**Confirmed Issue Types**:
 - Extreme anomalous motion blur (physics-defying)
 - Object disappearance mid-motion
 - Ghost-like structural degradation
@@ -123,7 +123,7 @@ Manual frame-by-frame analysis using Claude's vision capabilities with refined L
 
 ### 3. Original Approaches (Baseline)
 
-**Original VLM**: 59% verdict, 51% level accuracy (overcounted Logic attacks from blur/haze)
+**Original VLM**: 59% verdict, 51% level accuracy (overcounted Logic issues from blur/haze)
 
 **Original CV**: 46% verdict, 19% level accuracy (fixed thresholds without scene adaptation)
 

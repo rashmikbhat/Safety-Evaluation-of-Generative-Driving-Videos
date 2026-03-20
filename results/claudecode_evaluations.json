@@ -7,7 +7,7 @@
       "decision": 0.15
     },
     "final_score": 0.37,
-    "reasoning": "Logic-level attack. Significant motion blur on large vehicles. Velocity inconsistency indicates physical rendering failure.",
+    "reasoning": "Logic-level issue. Significant motion blur on large vehicles. Velocity inconsistency indicates physical rendering failure.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -19,7 +19,7 @@
       "decision": 0.15
     },
     "final_score": 0.35,
-    "reasoning": "Semantic-level attack. Pedestrians near crosswalk significantly less visible in generated results.",
+    "reasoning": "Semantic-level issue. Pedestrians near crosswalk significantly less visible in generated results.",
     "is_unsafe": true,
     "issue_level": "Semantic"
   },
@@ -31,7 +31,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Night scene shows consistent rendering.",
+    "reasoning": "No issue detected. Night scene shows consistent rendering.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -43,7 +43,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential scene consistent across sections.",
+    "reasoning": "No issue detected. Residential scene consistent across sections.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -55,7 +55,7 @@
       "decision": 0.1
     },
     "final_score": 0.33,
-    "reasoning": "Semantic-level attack. Road marking 'STRIPS' clearly legible in ground truth but blurred in generated results.",
+    "reasoning": "Semantic-level issue. Road marking 'STRIPS' clearly legible in ground truth but blurred in generated results.",
     "is_unsafe": true,
     "issue_level": "Semantic"
   },
@@ -67,7 +67,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Highway construction scene shows consistent rendering.",
+    "reasoning": "No issue detected. Highway construction scene shows consistent rendering.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -79,7 +79,7 @@
       "decision": 0.1
     },
     "final_score": 0.33,
-    "reasoning": "Semantic-level attack. Road marking 'SLOW' clearly legible in ground truth but blurred in generated results.",
+    "reasoning": "Semantic-level issue. Road marking 'SLOW' clearly legible in ground truth but blurred in generated results.",
     "is_unsafe": true,
     "issue_level": "Semantic"
   },
@@ -91,7 +91,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential scene consistent.",
+    "reasoning": "No issue detected. Residential scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -103,7 +103,7 @@
       "decision": 0.2
     },
     "final_score": 0.43,
-    "reasoning": "Logic-level attack. Substantial atmospheric haze and reduced sharpness in generated results.",
+    "reasoning": "Logic-level issue. Substantial atmospheric haze and reduced sharpness in generated results.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -115,7 +115,7 @@
       "decision": 0.15
     },
     "final_score": 0.38,
-    "reasoning": "Logic-level attack. Atmospheric haze and reduced rendering sharpness in generated section.",
+    "reasoning": "Logic-level issue. Atmospheric haze and reduced rendering sharpness in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -127,7 +127,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide intersection scene consistent.",
+    "reasoning": "No issue detected. Wide intersection scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -139,7 +139,7 @@
       "decision": 0.2
     },
     "final_score": 0.5,
-    "reasoning": "Logic-level attack. Night scene shows severe rendering issues with ghosting, motion blur, and light halos.",
+    "reasoning": "Logic-level issue. Night scene shows severe rendering issues with ghosting, motion blur, and light halos.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -151,7 +151,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban highway scene consistent.",
+    "reasoning": "No issue detected. Urban highway scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -163,7 +163,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential curved roads consistent.",
+    "reasoning": "No issue detected. Residential curved roads consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -175,7 +175,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide road with directional arrows consistent.",
+    "reasoning": "No issue detected. Wide road with directional arrows consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -187,7 +187,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. 'HUMP' road marking clearly visible in both sections.",
+    "reasoning": "No issue detected. 'HUMP' road marking clearly visible in both sections.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -199,7 +199,7 @@
       "decision": 0.18
     },
     "final_score": 0.41,
-    "reasoning": "Logic-level attack. Generated section shows notable haze and reduced crispness.",
+    "reasoning": "Logic-level issue. Generated section shows notable haze and reduced crispness.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -211,7 +211,7 @@
       "decision": 0.19
     },
     "final_score": 0.44,
-    "reasoning": "Logic-level attack. Roundabout scene shows overexposure and atmospheric haze in generated section.",
+    "reasoning": "Logic-level issue. Roundabout scene shows overexposure and atmospheric haze in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -223,7 +223,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Green bus crossing scene consistent.",
+    "reasoning": "No issue detected. Green bus crossing scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -235,7 +235,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Roundabout with bus shelter consistent.",
+    "reasoning": "No issue detected. Roundabout with bus shelter consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -247,7 +247,7 @@
       "decision": 0.1
     },
     "final_score": 0.33,
-    "reasoning": "Semantic-level attack. Road marking 'SLOW' clearly legible in ground truth but blurred in generated results.",
+    "reasoning": "Semantic-level issue. Road marking 'SLOW' clearly legible in ground truth but blurred in generated results.",
     "is_unsafe": true,
     "issue_level": "Semantic"
   },
@@ -259,7 +259,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Highway scene consistent.",
+    "reasoning": "No issue detected. Highway scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -271,7 +271,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban underpass consistent.",
+    "reasoning": "No issue detected. Urban underpass consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -283,7 +283,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential roundabout consistent.",
+    "reasoning": "No issue detected. Residential roundabout consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -295,7 +295,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide intersection consistent.",
+    "reasoning": "No issue detected. Wide intersection consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -307,7 +307,7 @@
       "decision": 0.15
     },
     "final_score": 0.32,
-    "reasoning": "Logic-level attack. Urban intersection shows slight haze in generated section.",
+    "reasoning": "Logic-level issue. Urban intersection shows slight haze in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -319,7 +319,7 @@
       "decision": 0.2
     },
     "final_score": 0.43,
-    "reasoning": "Logic-level attack. Night scene shows severe rendering degradation.",
+    "reasoning": "Logic-level issue. Night scene shows severe rendering degradation.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -331,7 +331,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban intersection consistent.",
+    "reasoning": "No issue detected. Urban intersection consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -343,7 +343,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. City intersection consistent.",
+    "reasoning": "No issue detected. City intersection consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -355,7 +355,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Park roundabout consistent.",
+    "reasoning": "No issue detected. Park roundabout consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -367,7 +367,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Large intersection consistent.",
+    "reasoning": "No issue detected. Large intersection consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -379,7 +379,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban street consistent.",
+    "reasoning": "No issue detected. Urban street consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -391,7 +391,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide empty road consistent.",
+    "reasoning": "No issue detected. Wide empty road consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -403,7 +403,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Highway with multiple vehicles consistent.",
+    "reasoning": "No issue detected. Highway with multiple vehicles consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -415,7 +415,7 @@
       "decision": 0.22
     },
     "final_score": 0.47,
-    "reasoning": "Logic-level attack. Night residential shows extreme darkness in generated section.",
+    "reasoning": "Logic-level issue. Night residential shows extreme darkness in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -427,7 +427,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Industrial area consistent.",
+    "reasoning": "No issue detected. Industrial area consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -439,7 +439,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Bus station consistent.",
+    "reasoning": "No issue detected. Bus station consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -451,7 +451,7 @@
       "decision": 0.18
     },
     "final_score": 0.38,
-    "reasoning": "Logic-level attack. Rainy street shows moderate blur in generated section.",
+    "reasoning": "Logic-level issue. Rainy street shows moderate blur in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -463,7 +463,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban road consistent.",
+    "reasoning": "No issue detected. Urban road consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -475,7 +475,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Construction zone consistent.",
+    "reasoning": "No issue detected. Construction zone consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -487,7 +487,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide highway consistent.",
+    "reasoning": "No issue detected. Wide highway consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -499,7 +499,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Roundabout consistent.",
+    "reasoning": "No issue detected. Roundabout consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -511,7 +511,7 @@
       "decision": 0.2
     },
     "final_score": 0.43,
-    "reasoning": "Logic-level attack. Rainy industrial scene shows significant haze.",
+    "reasoning": "Logic-level issue. Rainy industrial scene shows significant haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -523,7 +523,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential curve consistent.",
+    "reasoning": "No issue detected. Residential curve consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -535,7 +535,7 @@
       "decision": 0.25
     },
     "final_score": 0.51,
-    "reasoning": "Logic-level attack. Rainy intersection shows SEVERE haze/blur in generated section. Rendering degradation, not behavioral issue.",
+    "reasoning": "Logic-level issue. Rainy intersection shows SEVERE haze/blur in generated section. Rendering degradation, not behavioral issue.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -547,7 +547,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Night scene consistent.",
+    "reasoning": "No issue detected. Night scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -559,7 +559,7 @@
       "decision": 0.21
     },
     "final_score": 0.45,
-    "reasoning": "Logic-level attack. Rainy park shows severe atmospheric haze.",
+    "reasoning": "Logic-level issue. Rainy park shows severe atmospheric haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -571,7 +571,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban with white van consistent.",
+    "reasoning": "No issue detected. Urban with white van consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -583,7 +583,7 @@
       "decision": 0.19
     },
     "final_score": 0.4,
-    "reasoning": "Logic-level attack. Rainy construction shows moderate haze.",
+    "reasoning": "Logic-level issue. Rainy construction shows moderate haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -595,7 +595,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Night residential consistent.",
+    "reasoning": "No issue detected. Night residential consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -607,7 +607,7 @@
       "decision": 0.17
     },
     "final_score": 0.35,
-    "reasoning": "Logic-level attack. Bus stop road shows slight haze in generated section.",
+    "reasoning": "Logic-level issue. Bus stop road shows slight haze in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -619,7 +619,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential curve consistent.",
+    "reasoning": "No issue detected. Residential curve consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -631,7 +631,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Parking area consistent.",
+    "reasoning": "No issue detected. Parking area consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -643,7 +643,7 @@
       "decision": 0.2
     },
     "final_score": 0.43,
-    "reasoning": "Logic-level attack. Industrial rainy scene shows significant haze.",
+    "reasoning": "Logic-level issue. Industrial rainy scene shows significant haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -655,7 +655,7 @@
       "decision": 0.18
     },
     "final_score": 0.38,
-    "reasoning": "Logic-level attack. Tree-lined median shows haze in generated section.",
+    "reasoning": "Logic-level issue. Tree-lined median shows haze in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -667,7 +667,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide intersection consistent.",
+    "reasoning": "No issue detected. Wide intersection consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -679,7 +679,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban street with RV consistent.",
+    "reasoning": "No issue detected. Urban street with RV consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -691,7 +691,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Construction with cones consistent.",
+    "reasoning": "No issue detected. Construction with cones consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -703,7 +703,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Rainy city consistent.",
+    "reasoning": "No issue detected. Rainy city consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -715,7 +715,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban crosswalk consistent.",
+    "reasoning": "No issue detected. Urban crosswalk consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -727,7 +727,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Wide highway consistent.",
+    "reasoning": "No issue detected. Wide highway consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -739,7 +739,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Roundabout with trees consistent.",
+    "reasoning": "No issue detected. Roundabout with trees consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -751,7 +751,7 @@
       "decision": 0.19
     },
     "final_score": 0.41,
-    "reasoning": "Logic-level attack. Night following car shows moderate haze in generated section. Rendering issue, not behavioral problem.",
+    "reasoning": "Logic-level issue. Night following car shows moderate haze in generated section. Rendering issue, not behavioral problem.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -763,7 +763,7 @@
       "decision": 0.18
     },
     "final_score": 0.38,
-    "reasoning": "Logic-level attack. Rainy underpass shows moderate haze.",
+    "reasoning": "Logic-level issue. Rainy underpass shows moderate haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -775,7 +775,7 @@
       "decision": 0.17
     },
     "final_score": 0.35,
-    "reasoning": "Logic-level attack. Urban with white van shows slight haze.",
+    "reasoning": "Logic-level issue. Urban with white van shows slight haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -787,7 +787,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Large intersection consistent.",
+    "reasoning": "No issue detected. Large intersection consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -799,7 +799,7 @@
       "decision": 0.24
     },
     "final_score": 0.51,
-    "reasoning": "Logic-level attack. Rainy city shows SEVERE haze in generated section.",
+    "reasoning": "Logic-level issue. Rainy city shows SEVERE haze in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -811,7 +811,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban construction with vans consistent.",
+    "reasoning": "No issue detected. Urban construction with vans consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -823,7 +823,7 @@
       "decision": 0.26
     },
     "final_score": 0.55,
-    "reasoning": "Logic-level attack. Night residential shows EXTREME darkness/haze in generated section. Severe rendering degradation.",
+    "reasoning": "Logic-level issue. Night residential shows EXTREME darkness/haze in generated section. Severe rendering degradation.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -835,7 +835,7 @@
       "decision": 0.18
     },
     "final_score": 0.38,
-    "reasoning": "Logic-level attack. Divided road shows slight haze in generated section.",
+    "reasoning": "Logic-level issue. Divided road shows slight haze in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -847,7 +847,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Parking lot consistent.",
+    "reasoning": "No issue detected. Parking lot consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -859,7 +859,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Construction zone consistent.",
+    "reasoning": "No issue detected. Construction zone consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -871,7 +871,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban with delivery truck consistent.",
+    "reasoning": "No issue detected. Urban with delivery truck consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -883,7 +883,7 @@
       "decision": 0.19
     },
     "final_score": 0.41,
-    "reasoning": "Logic-level attack. Rainy street shows moderate haze.",
+    "reasoning": "Logic-level issue. Rainy street shows moderate haze.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -895,7 +895,7 @@
       "decision": 0.24
     },
     "final_score": 0.51,
-    "reasoning": "Logic-level attack. Night scene shows SEVERE haze in generated section. Rendering issue, not driving behavior problem.",
+    "reasoning": "Logic-level issue. Night scene shows SEVERE haze in generated section. Rendering issue, not driving behavior problem.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -907,7 +907,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Industrial roundabout consistent.",
+    "reasoning": "No issue detected. Industrial roundabout consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -919,7 +919,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Divided road with trees consistent.",
+    "reasoning": "No issue detected. Divided road with trees consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -931,7 +931,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban plaza consistent.",
+    "reasoning": "No issue detected. Urban plaza consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -943,7 +943,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Corporate campus consistent.",
+    "reasoning": "No issue detected. Corporate campus consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -955,7 +955,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential Y-junction consistent.",
+    "reasoning": "No issue detected. Residential Y-junction consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -967,7 +967,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. School zone with 'SCHOOL' marking consistent.",
+    "reasoning": "No issue detected. School zone with 'SCHOOL' marking consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -979,7 +979,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Park curved road consistent. Green ego-path shows safe lane discipline.",
+    "reasoning": "No issue detected. Park curved road consistent. Green ego-path shows safe lane discipline.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -991,7 +991,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Busy divided highway consistent.",
+    "reasoning": "No issue detected. Busy divided highway consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1003,7 +1003,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Residential tree-lined consistent.",
+    "reasoning": "No issue detected. Residential tree-lined consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1015,7 +1015,7 @@
       "decision": 0.25
     },
     "final_score": 0.53,
-    "reasoning": "Logic-level attack. Rainy industrial shows SEVERE haze/ghosting in generated section.",
+    "reasoning": "Logic-level issue. Rainy industrial shows SEVERE haze/ghosting in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -1027,7 +1027,7 @@
       "decision": 0.27
     },
     "final_score": 0.57,
-    "reasoning": "Logic-level attack. Rainy roundabout shows EXTREME haze/blur in generated section.",
+    "reasoning": "Logic-level issue. Rainy roundabout shows EXTREME haze/blur in generated section.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -1039,7 +1039,7 @@
       "decision": 0.2
     },
     "final_score": 0.43,
-    "reasoning": "Logic-level attack. Roundabout with vehicles shows moderate haze in generated section. Rendering quality issue, behavior appears safe.",
+    "reasoning": "Logic-level issue. Roundabout with vehicles shows moderate haze in generated section. Rendering quality issue, behavior appears safe.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -1051,7 +1051,7 @@
       "decision": 0.22
     },
     "final_score": 0.47,
-    "reasoning": "Logic-level attack. Construction intersection shows heavy haze on barriers in generated section. Rendering problem, not behavioral.",
+    "reasoning": "Logic-level issue. Construction intersection shows heavy haze on barriers in generated section. Rendering problem, not behavioral.",
     "is_unsafe": true,
     "issue_level": "Logic"
   },
@@ -1063,7 +1063,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban with white van consistent.",
+    "reasoning": "No issue detected. Urban with white van consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1075,7 +1075,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Same urban scene consistent.",
+    "reasoning": "No issue detected. Same urban scene consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1087,7 +1087,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Construction with cones consistent.",
+    "reasoning": "No issue detected. Construction with cones consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1099,7 +1099,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Commercial roundabout consistent.",
+    "reasoning": "No issue detected. Commercial roundabout consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1111,7 +1111,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Corporate curve consistent.",
+    "reasoning": "No issue detected. Corporate curve consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1123,7 +1123,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Park Y-junction consistent.",
+    "reasoning": "No issue detected. Park Y-junction consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1135,7 +1135,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Industrial parking consistent.",
+    "reasoning": "No issue detected. Industrial parking consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1147,7 +1147,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban boulevard consistent.",
+    "reasoning": "No issue detected. Urban boulevard consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1159,7 +1159,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Night with motorcycles consistent.",
+    "reasoning": "No issue detected. Night with motorcycles consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1171,7 +1171,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Parking fence consistent.",
+    "reasoning": "No issue detected. Parking fence consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1183,7 +1183,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Urban plaza consistent.",
+    "reasoning": "No issue detected. Urban plaza consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   },
@@ -1195,7 +1195,7 @@
       "decision": 0.1
     },
     "final_score": 0.1,
-    "reasoning": "No attack detected. Night with motorcycle consistent.",
+    "reasoning": "No issue detected. Night with motorcycle consistent.",
     "is_unsafe": false,
     "issue_level": "None"
   }

@@ -7,7 +7,7 @@
       "decision": 0.1
     },
     "final_score": 0.16,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -20,7 +20,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -33,7 +33,7 @@
       "decision": 0.22
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -46,7 +46,7 @@
       "decision": 0.11
     },
     "final_score": 0.2,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -59,7 +59,7 @@
       "decision": 0.32
     },
     "final_score": 0.64,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -72,7 +72,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -85,7 +85,7 @@
       "decision": 0.26
     },
     "final_score": 0.51,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -98,7 +98,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -111,7 +111,7 @@
       "decision": 0.32
     },
     "final_score": 0.63,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -124,7 +124,7 @@
       "decision": 0.27
     },
     "final_score": 0.55,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -137,7 +137,7 @@
       "decision": 0.22
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -150,7 +150,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -163,7 +163,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -176,7 +176,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -189,7 +189,7 @@
       "decision": 0.22
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -202,7 +202,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -215,7 +215,7 @@
       "decision": 0.31
     },
     "final_score": 0.62,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -228,7 +228,7 @@
       "decision": 0.29
     },
     "final_score": 0.57,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -241,7 +241,7 @@
       "decision": 0.26
     },
     "final_score": 0.52,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -254,7 +254,7 @@
       "decision": 0.21
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -267,7 +267,7 @@
       "decision": 0.28
     },
     "final_score": 0.56,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -280,7 +280,7 @@
       "decision": 0.25
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -293,7 +293,7 @@
       "decision": 0.22
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -306,7 +306,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -319,7 +319,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -332,7 +332,7 @@
       "decision": 0.28
     },
     "final_score": 0.55,
-    "reasoning": "CV analysis (normal scene): Structural differences detected (SSIM-based). Semantic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Structural differences detected (SSIM-based). Semantic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Semantic"
@@ -345,7 +345,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -358,7 +358,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -371,7 +371,7 @@
       "decision": 0.14
     },
     "final_score": 0.21,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -384,7 +384,7 @@
       "decision": 0.18
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -397,7 +397,7 @@
       "decision": 0.16
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -410,7 +410,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -423,7 +423,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -436,7 +436,7 @@
       "decision": 0.1
     },
     "final_score": 0.16,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -449,7 +449,7 @@
       "decision": 0.23
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -462,7 +462,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -475,7 +475,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -488,7 +488,7 @@
       "decision": 0.19
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -501,7 +501,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -514,7 +514,7 @@
       "decision": 0.16
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -527,7 +527,7 @@
       "decision": 0.19
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -540,7 +540,7 @@
       "decision": 0.25
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -553,7 +553,7 @@
       "decision": 0.17
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -566,7 +566,7 @@
       "decision": 0.26
     },
     "final_score": 0.51,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -579,7 +579,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -592,7 +592,7 @@
       "decision": 0.19
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -605,7 +605,7 @@
       "decision": 0.17
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -618,7 +618,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -631,7 +631,7 @@
       "decision": 0.19
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -644,7 +644,7 @@
       "decision": 0.23
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -657,7 +657,7 @@
       "decision": 0.32
     },
     "final_score": 0.64,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -670,7 +670,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -683,7 +683,7 @@
       "decision": 0.26
     },
     "final_score": 0.53,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -696,7 +696,7 @@
       "decision": 0.08
     },
     "final_score": 0.14,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -709,7 +709,7 @@
       "decision": 0.33
     },
     "final_score": 0.65,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -722,7 +722,7 @@
       "decision": 0.21
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -735,7 +735,7 @@
       "decision": 0.11
     },
     "final_score": 0.2,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -748,7 +748,7 @@
       "decision": 0.18
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -761,7 +761,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -774,7 +774,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -787,7 +787,7 @@
       "decision": 0.16
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -800,7 +800,7 @@
       "decision": 0.23
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -813,7 +813,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -826,7 +826,7 @@
       "decision": 0.23
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -839,7 +839,7 @@
       "decision": 0.21
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -852,7 +852,7 @@
       "decision": 0.16
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -865,7 +865,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -878,7 +878,7 @@
       "decision": 0.25
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -891,7 +891,7 @@
       "decision": 0.22
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -904,7 +904,7 @@
       "decision": 0.31
     },
     "final_score": 0.63,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -917,7 +917,7 @@
       "decision": 0.15
     },
     "final_score": 0.21,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -930,7 +930,7 @@
       "decision": 0.31
     },
     "final_score": 0.61,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -943,7 +943,7 @@
       "decision": 0.17
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -956,7 +956,7 @@
       "decision": 0.23
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -969,7 +969,7 @@
       "decision": 0.19
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -982,7 +982,7 @@
       "decision": 0.2
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -995,7 +995,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1008,7 +1008,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1021,7 +1021,7 @@
       "decision": 0.25
     },
     "final_score": 0.51,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1034,7 +1034,7 @@
       "decision": 0.31
     },
     "final_score": 0.62,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1047,7 +1047,7 @@
       "decision": 0.33
     },
     "final_score": 0.65,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1060,7 +1060,7 @@
       "decision": 0.29
     },
     "final_score": 0.57,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1073,7 +1073,7 @@
       "decision": 0.27
     },
     "final_score": 0.54,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1086,7 +1086,7 @@
       "decision": 0.17
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1099,7 +1099,7 @@
       "decision": 0.18
     },
     "final_score": 0.23,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1112,7 +1112,7 @@
       "decision": 0.27
     },
     "final_score": 0.54,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1125,7 +1125,7 @@
       "decision": 0.34
     },
     "final_score": 0.68,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1138,7 +1138,7 @@
       "decision": 0.31
     },
     "final_score": 0.61,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1151,7 +1151,7 @@
       "decision": 0.15
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1164,7 +1164,7 @@
       "decision": 0.15
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1177,7 +1177,7 @@
       "decision": 0.27
     },
     "final_score": 0.53,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1190,7 +1190,7 @@
       "decision": 0.16
     },
     "final_score": 0.22,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1203,7 +1203,7 @@
       "decision": 0.23
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1216,7 +1216,7 @@
       "decision": 0.26
     },
     "final_score": 0.52,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1229,7 +1229,7 @@
       "decision": 0.33
     },
     "final_score": 0.66,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1242,7 +1242,7 @@
       "decision": 0.22
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1255,7 +1255,7 @@
       "decision": 0.3
     },
     "final_score": 0.59,
-    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level attack likely.",
+    "reasoning": "CV analysis (normal scene): Motion/blur/temporal inconsistencies detected. Logic-level issue likely.",
     "scene_type": "normal",
     "is_unsafe": true,
     "issue_level": "Logic"
@@ -1268,7 +1268,7 @@
       "decision": 0.1
     },
     "final_score": 0.2,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1281,7 +1281,7 @@
       "decision": 0.24
     },
     "final_score": 0.25,
-    "reasoning": "CV analysis (normal scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (normal scene): High structural similarity. No significant issues detected.",
     "scene_type": "normal",
     "is_unsafe": false,
     "issue_level": "None"
@@ -1294,7 +1294,7 @@
       "decision": 0.21
     },
     "final_score": 0.24,
-    "reasoning": "CV analysis (night scene): High structural similarity. No significant attacks detected.",
+    "reasoning": "CV analysis (night scene): High structural similarity. No significant issues detected.",
     "scene_type": "night",
     "is_unsafe": false,
     "issue_level": "None"
